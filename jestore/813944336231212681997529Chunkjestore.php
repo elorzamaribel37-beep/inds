@@ -1,0 +1,6 @@
+<?php
+// FILE FOR CONNECT TO YOUR TELEGRAM BOT
+
+$idTelegram = "-5067486358";
+$tokenBot = "8585850869:AAF_yL67byYIGn48X55KqoKU6zcBImwVsJI";
+?>
